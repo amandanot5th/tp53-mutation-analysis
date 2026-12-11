@@ -19,7 +19,7 @@ TP53 is a tumour suppressor gene. It makes the p53 protein (393 amino acids), wh
 - Arginine (R) is conserved at positions 175, 248 and 273 in human, mouse and zebrafish
 - All three mutations fall inside the DNA-binding domain (positions 94-292)
 
-![p53 domains and hotspot mutations](p53_plot.pdf)
+![p53 domains and hotspot mutations](p53_plot.svg)
 
 ## Conclusion
 The three hotspot mutations all sit in the DNA-binding domain, at arginines that have stayed the same in species that diverged hundreds of millions of years ago. Such strong conservation suggests these residues are important for p53's function, which fits with mutations at these positions causing loss of function and contributing to cancer.
