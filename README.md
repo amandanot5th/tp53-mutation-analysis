@@ -29,5 +29,5 @@ The three hotspot mutations all sit in the DNA-binding domain, at arginines that
 - Only three mutations and three species were compared
 
 ## Files
-- `scripts/`: check.py, mutate.py, align.py, compare.py, plot.py
-- `data/`: FASTA files for human, mouse and zebrafish p53
+- Python scripts (main folder): check.py, mutate.py, align.py, compare.py, plot.py
+- Data and results (main folder): FASTA files for human, mouse and zebrafish p53, and the plot (p53_plot.svg)
